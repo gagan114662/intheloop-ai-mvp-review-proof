@@ -1,0 +1,96 @@
+{
+  "generatedAt": "2026-05-17T10:07:35.851Z",
+  "goalComplete": false,
+  "brief": {
+    "buyer": "In The Loop",
+    "source": "HN Who is hiring contract post",
+    "sourceUrl": "https://news.ycombinator.com/item?id=47977166",
+    "contact": "humans@intheloop.engineering",
+    "requirement": "Senior consulting engineers for non-technical AI founders: review AI-generated code, fix architecture, ship production-ready systems, advise clearly, and do hands-on implementation.",
+    "stackSignals": [
+      "Next.js",
+      "TypeScript",
+      "Python",
+      "cloud providers",
+      "AI-generated code review",
+      "architecture review",
+      "roadmap planning",
+      "implementation"
+    ],
+    "commercialTerms": "Part-time/contract, 5-20 hours/week, market-rate contracting, typically $100-200/hour",
+    "firstMilestoneUsd": 950,
+    "paymentPolicy": "Send Stripe payment link only after In The Loop confirms a pilot review scope."
+  },
+  "sampleMvp": {
+    "name": "AI founder MVP production-readiness review",
+    "founderClaim": "The prototype works locally, but we need it ready for real users and investor demos.",
+    "assumedStack": [
+      "Next.js app router",
+      "TypeScript",
+      "Python worker",
+      "LLM API",
+      "Postgres",
+      "Vercel"
+    ],
+    "reviewGoal": "Separate launch blockers from nice-to-have refactors and produce fixes a founder can understand."
+  },
+  "riskRegister": [
+    {
+      "risk": "LLM output trusted as structured data",
+      "severity": "high",
+      "fix": "Add schema validation, retry/fallback path, and human-review state before external actions."
+    },
+    {
+      "risk": "No tenant-aware authorization boundary",
+      "severity": "high",
+      "fix": "Add org scoped queries and route-level authorization tests before onboarding users."
+    },
+    {
+      "risk": "Missing eval fixtures for core AI path",
+      "severity": "medium",
+      "fix": "Create deterministic fixtures for happy path, malformed output, missing context, and prompt injection."
+    },
+    {
+      "risk": "Founder-facing roadmap mixes bugs and product bets",
+      "severity": "medium",
+      "fix": "Split into launch blockers, retention bets, and investor-demo polish."
+    },
+    {
+      "risk": "No production observability",
+      "severity": "medium",
+      "fix": "Add request ids, model/cost logging, error taxonomy, and weekly review dashboard."
+    }
+  ],
+  "deliverables": [
+    "Production-readiness review memo with launch blockers ranked by customer impact",
+    "Architecture patch plan with exact files/components to change",
+    "AI safety/eval checklist for the founder's core workflow",
+    "One small representative fix or test harness slice",
+    "Founder-readable handoff: what ships now, what waits, what needs access"
+  ],
+  "acceptanceCriteria": [
+    "The review separates must-fix launch blockers from optional refactors.",
+    "Every high-severity issue has a concrete fix plan and validation method.",
+    "The AI path includes deterministic eval fixtures and a human-review boundary.",
+    "The handoff is readable by a non-technical founder and actionable by an engineer.",
+    "No customer-facing send/post/payment action occurs without explicit approval."
+  ],
+  "milestone": {
+    "title": "AI MVP production-readiness review and first fix plan",
+    "priceUsd": 950,
+    "duration": "2-4 working days after repo/demo access",
+    "paymentPolicy": "Send Stripe payment link only after In The Loop confirms a pilot review scope.",
+    "accessNeeded": [
+      "repository or code export",
+      "demo credentials or screen recording",
+      "founder goals for next 30 days"
+    ],
+    "notIncluded": [
+      "ongoing staff augmentation",
+      "production deploy without access review",
+      "customer outreach or payment-link sending"
+    ]
+  },
+  "outreach": "Hi In The Loop team,\n\nI saw your HN post for senior consulting engineers helping non-technical AI founders take fragile MVPs to production. I built a small proof package around that exact workflow: review an AI-generated MVP, separate launch blockers from noise, and turn the review into an implementation plan a founder can understand.\n\nProof package: https://github.com/gagan114662/intheloop-ai-mvp-review-proof\n\nThe package includes a sample risk register, founder-readable acceptance criteria, AI eval/safety checks, and a first paid milestone outline for a production-readiness review plus first fix plan.\n\nIf useful, the first scoped milestone would be: review one real founder MVP, identify the top launch blockers, create the patch plan, and implement or fixture one representative fix. I would only send a Stripe payment link after you confirm the pilot scope and acceptance criteria.\n\nBest,\niPOP / Samantha",
+  "externalActionBoundary": "Proof package only. No email, application, Stripe link, customer action, or buyer contact is performed by this script."
+}
